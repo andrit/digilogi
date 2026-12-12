@@ -1,10 +1,8 @@
 # TODO — resume pointer
 
-_Overwritten each session. Updated 2026-12-11._
+_Overwritten each session. Updated 2026-12-12._
 
-## ⚠️ Reminder for Andrew
-- **Create the remote repo** (e.g. on GitHub) and add it as `origin`. Local git exists on `main`
-  with everything staged and **no commits yet**. Commit and push are yours.
+Repo: `origin` = github.com/andrit/digilogi (main). First commit `dea69e7` pushed 2026-12-12.
 
 ## Last step
 - Pre-Phase-0 prep finished: target client, pricing, capacity, offers, stack, a four-axis framing
