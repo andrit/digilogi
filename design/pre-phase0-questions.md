@@ -184,6 +184,15 @@ Rate bands sit inside Andrew's $50–$100 floor. Band names and amounts are plac
 
 - **One-off premium:** one-off rate = band rate + a premium (e.g. +25–50%, to decide).
   Subscription/retainer = band rate or a discount on it. The gap is the reason to convert.
+- **Referral discount (Andrew, 2026-12-13):** quotes carry a percentage on top of the base
+  estimate from the start (the *contingency*, amount to decide). The discount goes to the
+  **existing client who refers** a new one (corrected 2026-12-13: not to the referred client). It
+  is a **one-time credit**: **funded from the new client's quote contingency**, and **applied to
+  the referrer's next invoice** (decided 2026-12-13). The referral pays for its own reward, and
+  the band rate is never cut. Open: the trigger that earns the credit (the new client signs, or
+  pays a first invoice); its size (a fixed amount, or a % of the new quote, capped at its
+  contingency); what referral *partners* (non-clients) get, if anything; whether quotes show the
+  contingency.
 - **Retainer** = reserved hours per month. **Subscription** = a defined bundle per tier (e.g. T2
   hosting + upkeep + N Band-A requests). Both might exist; UL decides.
 
@@ -331,3 +340,9 @@ statement of purpose / headline copy. The candidate lines above are alternates, 
   trademarked and actively enforced.
 
 Status: lead candidate chosen. Final wording is settled in the product story.
+
+## Session note — 2026-12-13
+
+Phase 0 work: product story → v0.2 (method thesis "results that fit", partners, referral-first).
+Referral credit mechanics are decided and recorded under the rate bands above; its trigger and
+size are deferred to the pricing pass (listed in `TODO.md`).

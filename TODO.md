@@ -1,22 +1,33 @@
 # TODO — resume pointer
 
-_Overwritten each session. Updated 2026-12-12._
+_Overwritten each session. Updated 2026-12-13._
 
-Repo: `origin` = github.com/andrit/digilogi (main). First commit `dea69e7` pushed 2026-12-12.
+Repo: `origin` = github.com/andrit/digilogi (main). Andrew commits and pushes; Claude stages.
 
-## Last step
-- Pre-Phase-0 prep finished: target client, pricing, capacity, offers, stack, a four-axis framing
-  model, the funnel-as-system, copy candidates and a trademark check. All of it is in
-  `design/pre-phase0-questions.md`.
-- Phase 0 (Planning & DDD) entered. Product story drafted (v0.1) and ingested to RAG.
-- Decided: **intake is in v1**. The wizard-nod purpose statement is the lead copy.
+## Last step (2026-12-13)
+- Product story → **v0.2** (staged, re-ingested to RAG). Added Andrew's method thesis
+  **"results that fit"**: snapping software onto a mess just adds cruft, so practise operational
+  discipline (process optimization, workflow redesign, system integration, data-driven
+  decisions). It is the **method behind the offers**, sold through paid discovery; it opens more
+  work, and it should attract like-minded **partners**.
+- Partners: referral partners first, then delivery partners once demand passes the ~20 hrs/wk cap.
+- **Referral credit** (pricing section of `design/pre-phase0-questions.md`): one-time, goes to
+  the existing client who refers, funded from the new client's quote contingency, applied to the
+  referrer's next invoice.
+
+## Open questions (settle in the pricing/UL pass)
+- Referral credit **trigger**: earned when the new client signs, or when they pay a first invoice?
+- Referral credit **size**: a fixed amount, or a % of the new quote (capped at its contingency)?
+- What referral partners (non-clients) get, if anything; contingency %; do quotes show it?
+- Method: its name; is map → simplify → connect → measure the sequence (Claude's proposal);
+  is "operational discipline" client-facing language or internal only?
+- Whether and how v1 speaks to referral partners (decide in the Kano pass).
 
 ## Next step
-1. Andrew reviews `docs/product-development/product-story.md` (v0.1).
-2. Ubiquitous-language / glossary pass (`design/glossary.md`): offer names, website types, tiers,
-   work-type catalog + rate bands, retainer vs subscription, IaC interface points.
+1. Andrew reviews `docs/product-development/product-story.md` (v0.2) in full.
+2. Ubiquitous-language / glossary pass (`design/glossary.md`).
 3. Then: Kano → task-flow → user-flow → event-storm → bounded contexts.
 
 ## Load first
-- `design/pre-phase0-questions.md`
 - `docs/product-development/product-story.md`
+- `design/pre-phase0-questions.md` (pricing section)
